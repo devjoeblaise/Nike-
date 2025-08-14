@@ -1,0 +1,392 @@
+*{
+     margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+/* Importing font */
+body {
+  margin: 0;
+  font-family: 'Oswald', sans-serif;
+  background-color: black;
+  color: #111;
+}
+
+/* Top Banner */
+.top-banner {
+  background-color: #000;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background-color: black;
+}
+
+.logo {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 3px;
+}
+
+.nav-links a,
+.nav-icons a {
+  text-decoration: none;
+  color: #fff;
+  margin: 0 12px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-icons a:hover {
+  color: #f14e64;
+}
+
+/* Hero Section */
+.hero {
+  background-color: black;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-image {
+  width: 400px;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  font-size: 3rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #111;
+  margin: 10px 0;
+}
+
+.subtext {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.cta-button {
+  background-color: #111;
+  color: #fff;
+  padding: 15px 30px;
+  font-size: 1rem;
+  border: none;
+  text-decoration: none;
+  border-radius: 5px;
+  letter-spacing: 1px;
+  transition: background 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #f14e64;
+}
+
+/* Footer */
+.footer {
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* Importing font */
+body {
+  margin: 0;
+  font-family: 'Oswald', sans-serif;
+  background-color: black;
+  color: #111;
+  overflow-x: hidden;
+}
+
+/* Top Banner */
+.top-banner {
+  background-color: #000;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  animation: fadeDown 1s ease-out forwards;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background-color: black;
+  opacity: 0;
+  transform: translateY(-40px);
+  animation: slideDown 1s ease-out 0.5s forwards;
+}
+
+.logo {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 3px;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+.nav-links a,
+.nav-icons a {
+  text-decoration: none;
+  color: #fff;
+  margin: 0 12px;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-icons a:hover {
+  color: #f14e64;
+  transform: translateY(-3px);
+}
+
+/* Hero Section */
+.hero {
+  background-color: black;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 700px;
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeUp 1.2s ease-out 1s forwards;
+}
+
+.hero-image {
+  width: 400px;
+  max-width: 100%;
+  margin-bottom: 20px;
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.hero-image:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.hero-text {
+  font-size: 3rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #f4f4f4;
+  margin: 10px 0;
+  animation: fadeIn 1s ease-in-out 1.2s forwards;
+  opacity: 0;
+}
+
+.subtext {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #ccc;
+  animation: fadeIn 1s ease-in-out 1.4s forwards;
+  opacity: 0;
+}
+
+.cta-button {
+  background-color: #111;
+  color: #fff;
+  padding: 15px 30px;
+  font-size: 1rem;
+  border: none;
+  text-decoration: none;
+  border-radius: 5px;
+  letter-spacing: 1px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #f14e64;
+  transform: scale(1.05);
+}
+
+/* FOOTER STYLING*/
+
+.footer{
+    position: relative;
+    top: 50px;
+    left: 50px;
+    transform: translate(-50%, -50%);
+    max-width: 1280px;
+    width: 95%;
+    height: 2vh;
+    background: #0c0c0e;
+    border-radius: 6px;
+}
+
+.footer-row{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 3.5rem;
+    padding: 60px;
+}
+
+.footer-col h4{
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+.links{
+    margin-top: 20px;
+}
+
+.links li{
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.links li a{
+    text-decoration: none;
+    color: #bfbfbf;
+}
+
+.links li a:hover{
+    color: #fff;
+}
+
+.footer-col p{
+    margin: 20px 0;
+    color: #bfbfbf;
+    max-width: 300px;
+}
+
+.footer-col form{
+    display: flex;
+    gap: 5px;
+}
+
+.footer-col input{
+    height: 40px;
+    border-radius: 6px;
+    background: none;
+    width: 100%;
+    outline: none;
+    border: 1px solid #7489c6;
+    caret-color: #fff;
+    padding-left: 10px;
+}
+
+.footer-col input::placeholder{
+    color: #ccc;
+}
+
+.footer-col form button{
+    background: #fff;
+    outline: none;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+form button:hover{
+    background: #cecccc;
+}
+
+@media (max-width: 768px) {
+    .footer{
+        position: relative;
+        bottom: 0;
+        left: 0;
+        transform: none;
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .footer .footer-row{
+        padding: 20px;
+        gap: 1rem;
+    }
+
+    .footer-col form{
+        display: block;
+    }
+    
+    .footer-col form :where(input, button){
+        width: 100%;
+    }
+}
+
+/* Footer */
+.footer {
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  animation: fadeUp 1s ease-out 1.6s forwards;
+  opacity: 0;
+}
+
+/* ======== Animations ======== */
+
+@keyframes slideDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
